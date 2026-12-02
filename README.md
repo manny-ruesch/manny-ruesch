@@ -10,6 +10,7 @@ I design and ship end-to-end AI systems, Python/FastAPI tooling, and autonomous 
 
 ### Selected Repositories
 - **[`jobdeck`](https://github.com/manny-ruesch/jobdeck)** — Local-first ATS scouting CLI & FastAPI command center (`uvx jobdeck serve`). Parallel ingestion across 11 ATS/job feeds, sub-ms lookaround regex profile gating, hybrid LLM / Zero-API-Key triage with JSON truncation recovery, and headless A4 ATS PDF generation.
+- **[`otel-llm-budget-enforcer`](https://github.com/manny-ruesch/otel-llm-budget-enforcer)** — Self-hosted FastAPI LLM reverse proxy enforcing hierarchical sliding-window `Decimal` budgets, soft-cap dynamic model fallback, runaway agent loop circuit breaking, SSE streaming usage accounting, and OpenTelemetry GenAI spans.
 - **[`critic-refine-skill`](https://github.com/manny-ruesch/critic-refine-skill)** — 3-tier adversarial verification workflow (*Generator → Polymorphic Critic → Judge*) featuring zero-context blind audits and deductive anti-sycophancy scoring for AI coding agents.
 - **[`manny-ruesch.github.io`](https://manny-ruesch.github.io)** — Engineering portfolio and system architecture case studies.
 
